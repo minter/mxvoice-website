@@ -11,7 +11,7 @@
   "author": "Wade Minter",
   "license": "MIT",
   "dependencies": {
-    "astro": "^7.5.1"
+    "astro": "^7.5.2"
   },
   "overrides": {
     "esbuild": "0.28.1"
