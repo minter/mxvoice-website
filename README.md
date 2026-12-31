@@ -59,3 +59,13 @@ Then add a link in `src/components/DocsSidebar.astro`.
 Pushes to `main` automatically build and deploy to GitHub Pages via the workflow in `.github/workflows/github-pages.yml`.
 
 The site is live at https://mxvoice.app/
+
+## License
+
+This website's code and documentation are available under the [MIT License](LICENSE).
+
+The license does not cover:
+
+- The Nexa font files in `public/fonts/`, which belong to their respective owner and have their own license terms.
+- The ComedySportz name and logo, which belong to their respective owner.
+- The Mx. Voice name and logo.
