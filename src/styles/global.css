@@ -30,13 +30,21 @@
 
 html {
   font-size: 16px;
-  scroll-behavior: smooth;
+  /* Keep anchored headings clear of the fixed navbar */
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
     Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
   color: #444f60;
+  background: #fff;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -54,6 +62,28 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+/* ---------- Accessibility ---------- */
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 200;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  background: #fff;
+  color: #7f00ff;
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+main:focus {
+  outline: none;
 }
 
 /* ---------- Layout Utilities ---------- */
@@ -216,7 +246,8 @@ img {
   margin-bottom: 1rem;
 }
 
-.hero h2 {
+.hero h2,
+.hero .hero-subtitle {
   font-size: 1.15rem;
   font-weight: 400;
   opacity: 0.85;
@@ -285,7 +316,7 @@ img {
 }
 
 .section-header p {
-  color: #878787;
+  color: #626c7a;
   font-size: 1.05rem;
 }
 
@@ -321,7 +352,7 @@ img {
 
 .icon-box p {
   font-size: 0.9rem;
-  color: #999;
+  color: #626c7a;
   line-height: 1.6;
 }
 
@@ -356,7 +387,7 @@ img {
 }
 
 .feature-text p {
-  color: #878787;
+  color: #626c7a;
   line-height: 1.7;
 }
 
@@ -395,11 +426,11 @@ img {
 
 .testimonial-header span {
   font-size: 0.85rem;
-  color: #999;
+  color: #626c7a;
 }
 
 .testimonial-card p {
-  color: #878787;
+  color: #626c7a;
   line-height: 1.8;
   font-size: 0.95rem;
 }
@@ -453,7 +484,6 @@ img {
 
 .footer-brand p {
   font-size: 0.8rem;
-  opacity: 0.5;
 }
 
 /* ---------- Docs Layout ---------- */
@@ -474,8 +504,12 @@ img {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 1px;
-  color: #999;
+  color: #626c7a;
   margin-bottom: 0.75rem;
+}
+
+.docs-sidebar-toggle {
+  display: none;
 }
 
 .docs-sidebar ul {
@@ -683,8 +717,65 @@ img {
     position: relative;
     top: 0;
     flex: 1 1 auto;
+    align-self: stretch;
     border-bottom: 1px solid #ededed;
     padding-bottom: 1.5rem;
     margin-bottom: 1rem;
+  }
+
+  .docs-layout {
+    gap: 1rem;
+  }
+
+  .docs-sidebar-title {
+    display: none;
+  }
+
+  .docs-sidebar-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #8a93a0;
+    border-radius: 6px;
+    background: #fff;
+    color: #444f60;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .docs-sidebar-toggle::after {
+    content: '';
+    width: 0.5rem;
+    height: 0.5rem;
+    border-right: 2px solid;
+    border-bottom: 2px solid;
+    transform: translateY(-25%) rotate(45deg);
+  }
+
+  .docs-sidebar-toggle[aria-expanded='true']::after {
+    transform: translateY(25%) rotate(225deg);
+  }
+
+  .docs-sidebar ul {
+    margin-top: 0.75rem;
+  }
+
+  .docs-sidebar-toggle[aria-expanded='false'] + ul {
+    display: none;
+  }
+}
+
+/* Without JavaScript the toggle can't open, so show the list */
+@media (max-width: 768px) and (scripting: none) {
+  .docs-sidebar-toggle {
+    display: none;
+  }
+
+  .docs-sidebar-toggle[aria-expanded='false'] + ul {
+    display: block;
   }
 }

@@ -3,9 +3,10 @@ interface Props {
   title: string;
   description?: string;
   image?: string;
+  noindex?: boolean;
 }
 
-const { title, description, image } = Astro.props;
+const { title, description, image, noindex = false } = Astro.props;
 
 const defaultDescription = 'The software you\'ve trusted for 20 years to make your shows amazing. Rebuilt for modern performance.';
 const metaDescription = description || defaultDescription;
@@ -22,7 +23,8 @@ const ogImage = image ? new URL(image, 'https://mxvoice.app').href : 'https://mx
 
     <meta name="description" content={metaDescription} />
     <meta name="theme-color" content="#7f00ff" />
-    <link rel="canonical" href={canonicalUrl} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonicalUrl} />}
+    <link rel="sitemap" href="/sitemap-index.xml" />
 
     <!-- Open Graph -->
     <meta property="og:title" content={ogTitle} />
@@ -47,6 +49,7 @@ const ogImage = image ? new URL(image, 'https://mxvoice.app').href : 'https://mx
     </style>
   </head>
   <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <slot />
   </body>
 </html>

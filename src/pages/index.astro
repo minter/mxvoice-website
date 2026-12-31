@@ -1,4 +1,5 @@
 ---
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
@@ -8,11 +9,15 @@ import searchImage from '../assets/img/illustrations/interface-search-box.png';
 import hotkeysImage from '../assets/img/illustrations/interface-hotkeys.png';
 import playboxImage from '../assets/img/illustrations/interface-playbox.png';
 import cszLogo from '../assets/img/logos/comedysportz.png';
+
+const imageWidths = [400, 640, 800, 1100, 1600];
+const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
 ---
 
 <Base title="Improv Audio Software">
   <Navbar />
 
+  <main id="main" tabindex="-1">
   <!-- Hero -->
   <div class="hero hero-landing">
     <div class="container">
@@ -24,7 +29,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
         </div>
         <div class="col-1"></div>
         <div class="col-6">
-          <img src={heroImage.src} alt="Mx. Voice application screenshot" />
+          <Image src={heroImage} alt="Mx. Voice application screenshot" widths={imageWidths} sizes={imageSizes} loading="eager" fetchpriority="high" />
         </div>
       </div>
     </div>
@@ -34,29 +39,29 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
   <div class="section" id="about">
     <div class="container">
       <div class="section-header">
-        <div class="section-number">1</div>
+        <div class="section-number" aria-hidden="true">1</div>
         <h2>Sound Made Simple</h2>
         <p>Discover a seamless experience in show audio</p>
       </div>
 
       <div class="icon-grid">
         <div class="icon-box">
-          <div>&#128193;</div>
+          <div aria-hidden="true">&#128193;</div>
           <h3>Organize</h3>
           <p>Sort audio by category, title, artist, and tags. Add audio by individual files or in bulk</p>
         </div>
         <div class="icon-box">
-          <div>&#128269;</div>
+          <div aria-hidden="true">&#128269;</div>
           <h3>Search</h3>
           <p>Search by category, title, artist, or tags. Find what you want &mdash; fast.</p>
         </div>
         <div class="icon-box">
-          <div>&#9654;</div>
+          <div aria-hidden="true">&#9654;</div>
           <h3>Play</h3>
           <p>Auto-play a playlist out of the holding tank. Drag songs to hotkeys for quick access. Or search and play!</p>
         </div>
         <div class="icon-box">
-          <div>&#127911;</div>
+          <div aria-hidden="true">&#127911;</div>
           <h3>React</h3>
           <p>Astound your audience by finding the perfect sound clip at the right time. Battle-tested in ComedySportz clubs worldwide!</p>
         </div>
@@ -73,7 +78,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
   <div class="section section-grey">
     <div class="container">
       <div class="section-header">
-        <div class="section-number">2</div>
+        <div class="section-number" aria-hidden="true">2</div>
         <h2>Built For Improv Shows</h2>
         <p>Over 20 years of service to taking improv sound to the next level</p>
       </div>
@@ -85,7 +90,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
           <p>In the middle of an improv show, you need to find the perfect sound cue quickly. Mx. Voice is built with that in mind, and trusted by improv sound folks worldwide.</p>
         </div>
         <div class="feature-img">
-          <img src={searchImage.src} alt="Mx. Voice search interface" />
+          <Image src={searchImage} alt="Mx. Voice search interface" widths={imageWidths} sizes={imageSizes} />
         </div>
       </div>
 
@@ -96,7 +101,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
           <p>Mx. Voice is designed to let you search, find, and play your audio as fast as possible. Don't let the moment pass because you're looking for where you put that sound cue!</p>
         </div>
         <div class="feature-img">
-          <img src={hotkeysImage.src} alt="Mx. Voice hotkeys interface" />
+          <Image src={hotkeysImage} alt="Mx. Voice hotkeys interface" widths={imageWidths} sizes={imageSizes} />
         </div>
       </div>
 
@@ -107,7 +112,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
           <p>Quickly play, fade, and stop your audio, all the while knowing exactly what's going on.</p>
         </div>
         <div class="feature-img">
-          <img src={playboxImage.src} alt="Mx. Voice playback controls" />
+          <Image src={playboxImage} alt="Mx. Voice playback controls" widths={imageWidths} sizes={imageSizes} />
         </div>
       </div>
 
@@ -122,14 +127,14 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
   <div class="section">
     <div class="container">
       <div class="section-header">
-        <div class="section-number">3</div>
+        <div class="section-number" aria-hidden="true">3</div>
         <h2>20 Years Of User Love</h2>
         <p>From our first release in 2000 to a new era in 2020, we've been making life easier for people</p>
       </div>
 
       <div class="testimonial-card">
         <div class="testimonial-header">
-          <img src={cszLogo.src} alt="ComedySportz" />
+          <Image src={cszLogo} alt="ComedySportz" width={56} densities={[1, 2, 3]} />
           <div>
             <h3>Mike Topel</h3>
             <span>ComedySportz Austin</span>
@@ -144,7 +149,7 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
   <div class="section section-grey">
     <div class="container">
       <div class="section-header">
-        <div class="section-number">4</div>
+        <div class="section-number" aria-hidden="true">4</div>
         <h2>It's Free and Open Source</h2>
         <p>Mx. Voice is Free Software. Download it for Windows or macOS, or contribute to the source code on GitHub</p>
       </div>
@@ -155,6 +160,8 @@ import cszLogo from '../assets/img/logos/comedysportz.png';
       </div>
     </div>
   </div>
+
+  </main>
 
   <Footer />
 </Base>

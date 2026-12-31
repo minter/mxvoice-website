@@ -46,10 +46,11 @@ Before importing songs, you'll want to set up a few directories. Open Preference
 
 ### Other Settings
 
-- **Fade (seconds)** — How long audio takes to fade out when you stop playback. Default is 3 seconds.
+- **Fade (seconds)** — How long audio takes to fade out when you hold **Esc** or press **Shift+Esc**. Default is 3 seconds. (Tapping **Esc** stops immediately.)
+- **Crossfade (seconds)** — Overlaps songs in the holding tank's playlist mode. Off by default.
 - **Screen Mode** — Choose between Light, Dark, or Auto (follows your system setting).
 - **Prerelease Updates** — Toggle whether you receive beta versions or only stable releases.
-- **Debug Logging** — Enable detailed logging for troubleshooting. You can export logs from the Help menu if you need to report an issue.
+- **Debug Logging** — Enable detailed logging for troubleshooting. You can [export the logs](/docs/troubleshooting/#exporting-debug-logs) if you need to report an issue.
 
 ## Create Categories
 
@@ -79,11 +80,11 @@ The fastest way to populate your library is to import an entire folder of audio 
 
 Mx. Voice will scan the directory (including subfolders), extract metadata like title, artist, and duration from each file, and copy them into your configured audio directory.
 
-> **Supported audio formats:** MP3, WAV, OGG, FLAC, M4A, MP4, AAC
+> **Supported audio formats:** MP3, WAV, OGG, FLAC, M4A, MP4, Opus
 
 ### Add Individual Songs
 
-You can also add songs one at a time, which gives you more control over the title, artist, and category for each file.
+You can also add songs one at a time, which gives you more control over the title, artist, and category for each file. Choose **Songs → Add Song**, or drag an audio file onto the Mx. Voice window. See [Managing Songs](/docs/managing-songs/).
 
 ## Play Your First Song
 

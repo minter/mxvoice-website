@@ -19,18 +19,32 @@ const pages = [
   { href: '/docs/library-transfer/', label: 'Moving to a New Machine' },
   { href: '/docs/updating/', label: 'Updating the App' },
   { href: '/docs/troubleshooting/', label: 'Troubleshooting' },
+  { href: '/docs/privacy/', label: 'Privacy' },
 ];
+
+const isCurrent = (href: string) => currentPath === href || currentPath === href.slice(0, -1);
 ---
 
-<nav class="docs-sidebar">
+<nav class="docs-sidebar" aria-label="Documentation">
   <p class="docs-sidebar-title">Documentation</p>
-  <ul>
+  <button class="docs-sidebar-toggle" id="docs-sidebar-toggle" type="button" aria-expanded="false" aria-controls="docs-sidebar-list">
+    All documentation pages
+  </button>
+  <ul id="docs-sidebar-list">
     {pages.map(({ href, label }) => (
       <li>
-        <a href={href} class:list={[{ active: currentPath === href || currentPath === href.slice(0, -1) }]}>
+        <a href={href} class:list={[{ active: isCurrent(href) }]} aria-current={isCurrent(href) ? 'page' : undefined}>
           {label}
         </a>
       </li>
     ))}
   </ul>
 </nav>
+
+<script>
+  // Mobile: the page list is collapsed behind a button (see global.css)
+  const toggle = document.getElementById('docs-sidebar-toggle');
+  toggle?.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
+</script>

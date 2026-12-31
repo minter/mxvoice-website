@@ -25,6 +25,7 @@ const currentPath = Astro.url.pathname;
 <Base title={title} description={subtitle} image={image}>
   <Navbar />
 
+  <main id="main" tabindex="-1">
   <div class="hero hero-docs">
     <div class="container text-center">
       <h1>{title}</h1>
@@ -42,6 +43,8 @@ const currentPath = Astro.url.pathname;
       </div>
     </div>
   </div>
+
+  </main>
 
   <Footer />
 </Base>

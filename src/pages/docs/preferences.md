@@ -29,6 +29,7 @@ These settings are **shared across all profiles**. Changing them affects every p
 | Setting | What It Does |
 | --- | --- |
 | **Fade (seconds)** | How long audio takes to fade to silence when you hold Esc or press Shift+Esc. Default: 3 seconds. This setting is per-profile. |
+| **Crossfade (seconds)** | In the holding tank's [playlist mode](/docs/holding-tank/#storage-vs-playlist-mode), starts the next song this many seconds before the current one ends and blends the two. Default: 0 (off). This setting is per-profile. |
 
 ## Appearance
 
@@ -43,14 +44,20 @@ Adjust the font size of song listings in search results, hotkeys, and the holdin
 - **Cmd/Ctrl+=** — Increase font size
 - **Cmd/Ctrl+-** — Decrease font size
 
-The range is 5px to 25px (default: 11px). This setting is saved per-profile.
+The range is 8px to 25px (default: 11px). This setting is saved per-profile.
 
 ## Advanced Options
 
 | Setting | What It Does |
 | --- | --- |
-| **Enable Debug Logging** | Turns on detailed logging for troubleshooting. Logs are saved to daily log files and automatically pruned after 14 days. Use **Help → Export Logs** to share them with support. This setting is global (affects all profiles). |
+| **Enable Debug Logging** | Turns on detailed logging for troubleshooting. Logs are saved to daily log files and automatically pruned after 14 days. To share them with support, choose **Export Logs** from the **Mx. Voice** menu on macOS or the **Help** menu on Windows. This setting is global (affects all profiles). |
 | **Prerelease Updates** | When enabled, the auto-updater will also offer beta and alpha versions. Keep this off for a stable experience. This setting is per-profile, and the profile Mx. Voice opens on decides whether betas are offered. |
+
+## Privacy
+
+| Setting | What It Does |
+| --- | --- |
+| **Send anonymous usage data** | Sends feature-use counts and crash diagnostics that help improve Mx. Voice. Nothing is sent until you choose **Allow Analytics** in the notice shown on first launch, and you can turn it off here at any time. See [Privacy](/docs/privacy/) for what is sent. This setting is global (affects all profiles). |
 
 ## Global vs. Per-Profile Settings
 
@@ -60,7 +67,9 @@ The range is 5px to 25px (default: 11px). This setting is saved per-profile.
 | Database File Location | Global (all profiles) |
 | Hotkeys / Holding Tank Directory | Global (all profiles) |
 | Debug Logging | Global (all profiles) |
+| Send anonymous usage data | Global (all profiles) |
 | Fade (seconds) | Per-profile |
+| Crossfade (seconds) | Per-profile |
 | Screen Mode | Per-profile |
 | Font Size | Per-profile |
 | Prerelease Updates | Per-profile |
