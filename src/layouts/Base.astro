@@ -8,7 +8,7 @@ interface Props {
 
 const { title, description, image, noindex = false } = Astro.props;
 
-const defaultDescription = 'The software you\'ve trusted for 20 years to make your shows amazing. Rebuilt for modern performance.';
+const defaultDescription = 'The software you\'ve trusted since 2000 to make your shows amazing. Rebuilt for modern performance.';
 const metaDescription = description || defaultDescription;
 const ogTitle = `Mx. Voice — ${title}`;
 const canonicalUrl = new URL(Astro.url.pathname, 'https://mxvoice.app').href;
