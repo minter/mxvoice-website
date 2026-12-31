@@ -22,6 +22,8 @@ Use the two mode buttons in the holding tank header to switch between modes.
 | **Storage** (default) | Songs are played individually. Click a song to select it, double-click to play. Playback stops at the end of each song. |
 | **Playlist** | Songs play automatically in sequence. When one song ends, the next starts. A speaker icon indicates the currently playing track. |
 
+To blend each song into the next in Playlist mode, set **Crossfade (seconds)** in [Preferences](/docs/preferences/#audio-controls).
+
 ## Adding Songs
 
 - **Drag and drop** — Drag a song from the search results into the holding tank list.

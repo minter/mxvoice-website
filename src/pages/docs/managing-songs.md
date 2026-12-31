@@ -15,7 +15,7 @@ Mx. Voice supports the following audio formats:
 - FLAC (.flac)
 - M4A (.m4a)
 - MP4 (.mp4)
-- AAC (.aac)
+- Opus (.opus)
 
 ## Adding a Single Song
 
@@ -32,6 +32,12 @@ Mx. Voice supports the following audio formats:
 4. Click **Add** to save the song to your library.
 
 The audio file is copied into your configured audio files directory with a unique filename to prevent conflicts.
+
+## Dragging Files into the Window
+
+You can also drag audio files from Finder or File Explorer and drop them anywhere on the Mx. Voice window. Drop a single file to open the Add New Song dialog, or several files to import them together and choose their categories before anything is added.
+
+Files in unsupported formats are skipped.
 
 ## Bulk Import
 
@@ -53,7 +59,7 @@ Mx. Voice scans the directory recursively (including subfolders) and for each au
 <img src="/docs/edit-song.png" alt="Edit Song" width="500" />
 
 1. Select a song in the search results.
-2. Open the edit dialog (double-click or use the edit action).
+2. Choose **Songs → Edit Selected Song**, or right-click the song and choose **Edit**. (Double-clicking a song plays it.)
 3. Update the **Title**, **Artist**, **Category**, or **Info** fields.
 4. Click **Save**. The search results refresh automatically.
 

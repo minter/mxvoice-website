@@ -34,6 +34,12 @@ On first launch, a **Default User** profile is created automatically. It appears
 
 New profiles start with default preferences and empty hotkey and holding tank tabs. To bring in a layout from another profile, use **Shows → Import Show from Another Profile…**. Profile names must be unique.
 
+## Duplicating a Profile
+
+To start a new profile from an existing one, open the profile you want to copy, then choose **Profile → Duplicate Profile…** and give the copy a name. The copy is independent, so changes to one don't affect the other.
+
+The Default User profile can't be duplicated. To reuse a layout from it, create a new profile and use **Shows → Import Show from Another Profile…**.
+
 ## Switching Profiles
 
 To switch to a different profile, go to **Profile → Switch Profile…** in the menu bar. The profile list opens right in the window, without restarting the app. Your current profile is grayed out, and **Esc** takes you back.
@@ -53,7 +59,7 @@ Click the delete button next to a profile in the launcher. The Default User prof
 Each profile maintains its own:
 
 - **Shows** — each one a saved layout of hotkey assignments (all 5 tabs, F1–F12 each) and holding tank lists (all 5 tabs)
-- **Display preferences** — screen mode (light/dark/auto), fade-out duration, column order
+- **Display preferences** — screen mode (light/dark/auto), fade-out and crossfade duration, column order
 - **Prerelease updates** — whether beta versions are offered
 - **Window state** — window size and position
 
@@ -64,6 +70,7 @@ All profiles share:
 - **Song database** — all profiles search the same library of songs. Adding or removing songs affects all profiles.
 - **Directory settings** — audio files directory, database location, and hotkey/holding tank file directory.
 - **Debug logging** — the logging toggle is global.
+- **Usage data** — the [analytics choice](/docs/privacy/) applies to every profile.
 
 ## Where Profiles Are Stored
 

@@ -1,16 +1,17 @@
 ---
+import { Image } from 'astro:assets';
 import logoLight from '../assets/img/logos/mxvoice-logo-white-text.png';
 import logoDark from '../assets/img/logos/mxvoice-logo.png';
 ---
 
-<nav class="navbar" id="navbar">
+<nav class="navbar" id="navbar" aria-label="Main">
   <div class="container">
     <a href="/" class="navbar-brand">
-      <img class="logo-light" src={logoLight.src} alt="Mx. Voice" />
-      <img class="logo-dark" src={logoDark.src} alt="Mx. Voice" />
+      <Image class="logo-light" src={logoLight} alt="Mx. Voice" width={112} densities={[1, 2, 3]} loading="eager" />
+      <Image class="logo-dark" src={logoDark} alt="Mx. Voice" width={112} densities={[1, 2, 3]} loading="eager" />
     </a>
 
-    <button class="navbar-burger" id="navbar-burger" aria-label="Menu">
+    <button class="navbar-burger" id="navbar-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navbar-links">
       <span></span>
       <span></span>
       <span></span>
@@ -36,7 +37,17 @@ import logoDark from '../assets/img/logos/mxvoice-logo.png';
   // Mobile toggle
   const burger = document.getElementById('navbar-burger');
   const links = document.getElementById('navbar-links');
+  const setMenuOpen = (open: boolean) => {
+    links?.classList.toggle('open', open);
+    burger?.setAttribute('aria-expanded', String(open));
+  };
   burger?.addEventListener('click', () => {
-    links?.classList.toggle('open');
+    setMenuOpen(burger.getAttribute('aria-expanded') !== 'true');
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && burger?.getAttribute('aria-expanded') === 'true') {
+      setMenuOpen(false);
+      burger.focus();
+    }
   });
 </script>

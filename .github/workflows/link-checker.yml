@@ -24,5 +24,12 @@ jobs:
       - name: Check links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress ./dist
-          fail: false
+          # --root-dir resolves links that start with "/"; --index-files lets
+          # links to directories have their #fragments checked
+          args: >-
+            --no-progress
+            --root-dir ${{ github.workspace }}/dist
+            --index-files index.html
+            --include-fragments
+            ./dist
+          fail: true
