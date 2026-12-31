@@ -3,6 +3,8 @@ import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Navbar from '../components/Navbar.astro';
 import Footer from '../components/Footer.astro';
+import DownloadButtons from '../components/DownloadButtons.astro';
+import { SOURCE } from '../links';
 
 import heroImage from '../assets/img/illustrations/mxvoice-light.png';
 import searchImage from '../assets/img/illustrations/interface-search-box.png';
@@ -24,7 +26,7 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
       <div class="columns">
         <div class="col-5">
           <h1>Mx. Voice</h1>
-          <h2>The software you've trusted for 20 years to make your shows amazing. Rebuilt.</h2>
+          <h2>The software you've trusted since 2000 to make your shows amazing. Rebuilt.</h2>
           <a href="#about" class="btn btn-outline-light">Get Started</a>
         </div>
         <div class="col-1"></div>
@@ -67,10 +69,7 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
         </div>
       </div>
 
-      <div class="btn-group">
-        <a href="https://download.mxvoice.app/download/exe" class="btn btn-primary">Download Windows</a>
-        <a href="https://download.mxvoice.app/download/dmg" class="btn btn-primary">Download OS X</a>
-      </div>
+      <DownloadButtons />
     </div>
   </div>
 
@@ -80,7 +79,7 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
       <div class="section-header">
         <div class="section-number" aria-hidden="true">2</div>
         <h2>Built For Improv Shows</h2>
-        <p>Over 20 years of service to taking improv sound to the next level</p>
+        <p>Taking improv sound to the next level since 2000</p>
       </div>
 
       <div class="feature-row">
@@ -116,10 +115,7 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
         </div>
       </div>
 
-      <div class="btn-group">
-        <a href="https://download.mxvoice.app/download/exe" class="btn btn-primary">Download Windows</a>
-        <a href="https://download.mxvoice.app/download/dmg" class="btn btn-primary">Download OS X</a>
-      </div>
+      <DownloadButtons />
     </div>
   </div>
 
@@ -128,8 +124,8 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
     <div class="container">
       <div class="section-header">
         <div class="section-number" aria-hidden="true">3</div>
-        <h2>20 Years Of User Love</h2>
-        <p>From our first release in 2000 to a new era in 2020, we've been making life easier for people</p>
+        <h2>User Love Since 2000</h2>
+        <p>From our first release to today's rebuilt app, we've been making life easier for people</p>
       </div>
 
       <div class="testimonial-card">
@@ -153,11 +149,9 @@ const imageSizes = '(max-width: 768px) calc(100vw - 3rem), 550px';
         <h2>It's Free and Open Source</h2>
         <p>Mx. Voice is Free Software. Download it for Windows or macOS, or contribute to the source code on GitHub</p>
       </div>
-      <div class="btn-group">
-        <a href="https://download.mxvoice.app/download/exe" class="btn btn-primary">Download Windows</a>
-        <a href="https://download.mxvoice.app/download/dmg" class="btn btn-primary">Download OS X</a>
-        <a href="https://github.com/minter/mxvoice-electron" class="btn btn-primary">Get Source</a>
-      </div>
+      <DownloadButtons>
+        <a href={SOURCE} class="btn btn-primary">Get Source</a>
+      </DownloadButtons>
     </div>
   </div>
 

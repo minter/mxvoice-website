@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import logoLight from '../assets/img/logos/mxvoice-logo-white-text.png';
 import logoDark from '../assets/img/logos/mxvoice-logo.png';
+import { DOWNLOAD_MACOS, DOWNLOAD_WINDOWS, RELEASES, SOURCE } from '../links';
 ---
 
 <nav class="navbar" id="navbar" aria-label="Main">
@@ -18,11 +19,11 @@ import logoDark from '../assets/img/logos/mxvoice-logo.png';
     </button>
 
     <div class="navbar-links" id="navbar-links">
-      <a href="https://download.mxvoice.app/download/exe">Download Windows</a>
-      <a href="https://download.mxvoice.app/download/dmg">Download OS X</a>
-      <a href="https://github.com/minter/mxvoice-electron/releases">All Releases</a>
+      <a href={DOWNLOAD_WINDOWS}>Download Windows</a>
+      <a href={DOWNLOAD_MACOS}>Download macOS</a>
+      <a href={RELEASES}>All Releases</a>
       <a href="/docs/">Documentation</a>
-      <a href="https://github.com/minter/mxvoice-electron" class="navbar-cta">Get Source</a>
+      <a href={SOURCE} class="navbar-cta">Get Source</a>
     </div>
   </div>
 </nav>

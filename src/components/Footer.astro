@@ -1,6 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import logo from '../assets/img/logos/mxvoice-logo-white-text.png';
+import { DOWNLOAD_MACOS, DOWNLOAD_WINDOWS, RELEASES, SOURCE } from '../links';
 ---
 
 <footer class="footer">
@@ -9,10 +10,10 @@ import logo from '../assets/img/logos/mxvoice-logo-white-text.png';
       <div>
         <h4>Product</h4>
         <ul>
-          <li><a href="https://download.mxvoice.app/download/exe">Download for Windows</a></li>
-          <li><a href="https://download.mxvoice.app/download/dmg">Download for macOS</a></li>
-          <li><a href="https://github.com/minter/mxvoice-electron">Get Source Code</a></li>
-          <li><a href="https://github.com/minter/mxvoice-electron/releases">All Versions</a></li>
+          <li><a href={DOWNLOAD_WINDOWS}>Download for Windows</a></li>
+          <li><a href={DOWNLOAD_MACOS}>Download for macOS</a></li>
+          <li><a href={SOURCE}>Get Source Code</a></li>
+          <li><a href={RELEASES}>All Versions</a></li>
         </ul>
       </div>
       <div>

@@ -25,8 +25,9 @@ npm run preview
 ```
 src/
 ├── assets/img/          # Images (optimized by Astro)
-├── components/          # Astro components (Navbar, Footer, DocsSidebar)
+├── components/          # Astro components (Navbar, Footer, DocsSidebar, DownloadButtons)
 ├── layouts/             # Page layouts (Base, Docs)
+├── links.ts             # Shared download and source links
 ├── pages/
 │   ├── index.astro      # Landing page
 │   └── docs/            # Documentation (Markdown)
@@ -56,7 +57,7 @@ Then add a link in `src/components/DocsSidebar.astro`.
 
 ## Deployment
 
-Pushes to `main` automatically build and deploy to GitHub Pages via the workflow in `.github/workflows/github-pages.yml`.
+Pushes to `main` automatically build and deploy to GitHub Pages via the workflow in `.github/workflows/deploy.yml`.
 
 The site is live at https://mxvoice.app/
 

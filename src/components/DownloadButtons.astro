@@ -1,0 +1,9 @@
+---
+import { DOWNLOAD_MACOS, DOWNLOAD_WINDOWS } from '../links';
+---
+
+<div class="btn-group">
+  <a href={DOWNLOAD_WINDOWS} class="btn btn-primary">Download for Windows</a>
+  <a href={DOWNLOAD_MACOS} class="btn btn-primary">Download for macOS</a>
+  <slot />
+</div>
