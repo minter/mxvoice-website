@@ -2,7 +2,6 @@
 title: Preferences
 subtitle: Configure directories, audio, appearance, and more
 layout: ../../layouts/Docs.astro
-image: /docs/preferences.png
 ---
 
 ## Opening Preferences

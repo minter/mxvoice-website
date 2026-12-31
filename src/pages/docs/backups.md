@@ -2,7 +2,6 @@
 title: Backups
 subtitle: Automatic and manual backups of your profile data
 layout: ../../layouts/Docs.astro
-image: /docs/restore-backup.png
 ---
 
 ## Overview

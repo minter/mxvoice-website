@@ -1,7 +1,6 @@
 ---
 title: Hotkeys
 subtitle: Assign songs to function keys for instant playback
-image: /docs/hotkeys-panel.png
 layout: ../../layouts/Docs.astro
 ---
 

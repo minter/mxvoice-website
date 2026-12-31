@@ -2,7 +2,6 @@
 title: Managing Songs
 subtitle: Add, organize, and manage your audio library
 layout: ../../layouts/Docs.astro
-image: /docs/add-song.png
 ---
 
 ## Supported Audio Formats
@@ -28,6 +27,7 @@ Mx. Voice supports the following audio formats:
    - **Artist** — auto-populated from metadata.
    - **Category** (required) — select from existing categories or create a new one.
    - **Info** — optional notes or tags.
+   - **Volume**, **Start**, and **End** — optional playback settings. See [Volume, Start, and End](#volume-start-and-end).
    - **Duration** — automatically calculated (read-only).
 4. Click **Add** to save the song to your library.
 
@@ -60,10 +60,24 @@ Mx. Voice scans the directory recursively (including subfolders) and for each au
 
 1. Select a song in the search results.
 2. Choose **Songs → Edit Selected Song**, or right-click the song and choose **Edit**. (Double-clicking a song plays it.)
-3. Update the **Title**, **Artist**, **Category**, or **Info** fields.
+3. Update the **Title**, **Artist**, **Category**, **Info**, **Volume**, **Start**, or **End** fields.
 4. Click **Save**. The search results refresh automatically.
 
 Duration cannot be edited — it's always calculated from the audio file.
+
+## Volume, Start, and End
+
+The Add New Song and Edit This Song dialogs let you adjust how a song plays, so every cue comes in at the right level and the right moment:
+
+| Field | What It Does |
+| --- | --- |
+| **Volume** | Lowers this song relative to the rest of your library. It works together with the volume slider in the [playback controls](/docs/playback/). Default: 100%. |
+| **Start** | Where playback begins. Use it to skip a long intro. Leave it blank to start at the beginning. |
+| **End** | Where playback stops. Leave it blank to play to the end of the file. |
+
+Enter times as minutes and seconds, such as `1:05`. **Start** must be earlier than **End**.
+
+These settings apply wherever you play the song. The audio file itself isn't changed, so you can adjust or clear them at any time.
 
 ## Deleting Songs
 

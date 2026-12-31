@@ -2,7 +2,6 @@
 title: Shows
 subtitle: Save hotkey and holding tank layouts, and switch between them
 layout: ../../layouts/Docs.astro
-image: /docs/import-show.png
 ---
 
 ## Overview
