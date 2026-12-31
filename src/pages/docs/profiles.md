@@ -2,7 +2,6 @@
 title: Profiles
 subtitle: Separate setups for different performers, teams, or venues
 layout: ../../layouts/Docs.astro
-image: /docs/profile-launcher.png
 ---
 
 ## Overview

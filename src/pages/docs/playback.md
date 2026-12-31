@@ -2,7 +2,6 @@
 title: Playback Controls
 subtitle: Play, fade, and control your audio during shows
 layout: ../../layouts/Docs.astro
-image: /docs/playback-controls.png
 ---
 
 ## Overview

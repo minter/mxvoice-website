@@ -2,7 +2,6 @@
 title: Holding Tank
 subtitle: Stage songs for quick access or automatic playlist playback
 layout: ../../layouts/Docs.astro
-image: /docs/holding-tank.png
 ---
 
 ## Overview

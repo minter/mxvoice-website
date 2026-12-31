@@ -2,7 +2,6 @@
 title: Search
 subtitle: Find the right song fast, even in the middle of a show
 layout: ../../layouts/Docs.astro
-image: /docs/search-panel.png
 ---
 
 ## Overview
